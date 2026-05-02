@@ -2,6 +2,18 @@
 
 This template makes each push notify `Olabits-Dev/Olabits-Dev` so your profile activity workflow can update automatically.
 
+## Fastest way for future repos
+
+Run this local command:
+
+```bash
+create-profile-synced-repo <new-repo-name> --public
+```
+
+It will:
+- create the repo from this template
+- set `PROFILE_UPDATE_TOKEN` automatically
+
 ## Required once per new repo
 
 1. Go to `Settings` -> `Secrets and variables` -> `Actions`.
